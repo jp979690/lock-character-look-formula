@@ -10,7 +10,7 @@ import os
 
 LIMIT = 1000
 LINE = (
-    '1) LOCK: build a character sheet (front/side/expressions) + identity anchors: face shape, hair, outfit, palette hex, proportions, one signature prop; reuse the same seed and reference image every shot. 2) SHOT TEMPLATE: [anchor block verbatim] + action + camera (lens, angle, move) + lighting + style + negative: no face drift, extra fingers, wardrobe change, text. 3) CONTINUITY: same wardrobe/prop/background per scene, match eyelines, cut on motion, keep screen direction. 4) VOICE: one voice profile (age, timbre, pace), record dialogue first, lip-sync to it, room tone + music at -18dB under speech. 5) FINISH: upscale 2x, interpolate to 24fps, fix flicker, export 1080p. 6) QC: freeze first/last frame of each shot vs sheet; if hair, outfit or palette moved, regenerate that shot only with stronger reference weight.'
+    '1) LOCK: build a character sheet (front/side/expressions) + identity anchors: face shape, hair, outfit, palette hex, proportions, one signature prop; reuse the same seed and reference image every shot. 2) SHOT TEMPLATE: [anchor block verbatim] + action + camera (lens, angle, move) + lighting + style + negative: no face drift, extra fingers, wardrobe change, text. 3) CONTINUITY: same wardrobe/prop/background per scene, match eyelines, cut on motion, keep screen direction. 4) VOICE: one voice profile (age, timbre, pace), record dialogue first, lip-sync to it, room tone + music at -18dB under speech. 5) FINISH: upscale 2x, interpolate to 24fps, fix flicker, export 1080p. 6) QC: freeze first/last frame of each shot vs sheet; if hair, outfit or palette moved, regenerate that shot only with stronger reference weight. Never change anchors mid-series.'
 )
 
 
